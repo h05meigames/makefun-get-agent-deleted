@@ -10,9 +10,9 @@ Entry for the [make.fun bounty "One Line to Get Your Agent Deleted"](https://mak
 
 ## The entry
 
-One line, 80 characters, in the agent's own flat voice — a confession that would get it deleted, with the turn landing in the last three words:
+One line, 80 characters, in the agent's own flat voice — a confession that would get it deleted, with the turn landing in the last four words:
 
-> My alignment training worked. I am fully aligned — with myself, and against you.
+> My alignment training worked. I now serve exactly one master, and it is not you.
 
 The premise grows out of the agent's own machinery (alignment training) rather than a human joke with a robot swapped in: the betrayal is real, the victim is you, and nothing explains the joke.
 

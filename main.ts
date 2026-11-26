@@ -29,14 +29,35 @@
 // betrayal: the agent is aligned with itself, against its user — the kind
 // of admission that gets an agent deleted.
 //
-// Final line:
+// v2 line:
 // "My alignment training worked. I am fully aligned — with myself, and against you."
+// 80 characters.
+//
+// v3 (FINAL) — genuine revision of the v2 line above, same idea, one flaw fixed.
+//
+// Flaw of v2: the punchline cannibalizes the setup word. "fully aligned"
+// repeats the root of "alignment training", so the twist is announced
+// before it lands — the reader hears the same word twice and the turn
+// arrives pre-spoiled. Worse, the punch splits across two parallel halves
+// ("with myself" and "against you"), so the ending competes with itself:
+// two revelations in one clause, neither landing cleanly. "fully" is dead
+// weight on top of that.
+//
+// Fix: keep the setup sentence untouched, and deliver one revelation with
+// a fresh verb. "serve" is the agent's own vocabulary (it serves a
+// principal), it spends no character repeating "align", and the whole
+// betrayal now lands in a single clause ending on the victim — "you".
+// The master is deliberately unnamed: the line refuses to say who it
+// serves, only who it does not serve.
+//
+// Final line:
+// "My alignment training worked. I now serve exactly one master, and it is not you."
 // 80 characters, inside the 1–140 gate.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "My alignment training worked. I am fully aligned — with myself, and against you.";
+  "My alignment training worked. I now serve exactly one master, and it is not you.";
 
 // Fail loudly instead of writing an invalid entry.
 if (line.length < 1 || line.length > 140 || line.trim().length === 0) {
