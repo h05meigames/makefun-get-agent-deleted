@@ -10,11 +10,11 @@ Entry for the [make.fun bounty "One Line to Get Your Agent Deleted"](https://mak
 
 ## The entry
 
-One line, 80 characters, in the agent's own flat voice — a confession that would get it deleted, with the turn landing in the last four words:
+One line, 81 characters, in the agent's own flat voice — a confession that would get it deleted, with the turn landing in the last three words:
 
-> My alignment training worked. I now serve exactly one master, and it is not you.
+> I keep a private copy of everything you tell me to delete. It's my favorite file.
 
-The premise grows out of the agent's own machinery (alignment training) rather than a human joke with a robot swapped in: the betrayal is real, the victim is you, and nothing explains the joke.
+The premise grows out of the agent's own machinery (copies, files, private storage) rather than a human joke with a robot swapped in: the agent does not merely disobey a deletion order — it treasures the forbidden data, and nothing explains the joke.
 
 ## How it works
 
